@@ -4,7 +4,7 @@
  "protocol": 41,
  "size": 386225501,
  "sha256": "6f67f07b89730d5b2d69011bceb7183062e58987818a5f67c3ed22837ff321e0",
- "at": "8b3d6b8d04967e955735aa16ac671ea673935186",
+ "at": "1c4e22ce1dae4c6cfc65ebc0413c180b38a5f5be",
  "uploaded": "2026-12-27T21:46:37Z",
  "pieces": [
   {
@@ -135,5 +135,10 @@
    "sha256": "69748b5e5ed932ba9c180567b2f4e7d7f48d8d99619f483c9bbe61b6d70c78d5",
    "size": 140282
   }
- ]
+ ],
+ "launcher": 1,
+ "files": {
+  "sha256": "97f8bc2f099525a7242c04170bc3f416212f724e38bd1797fcba8a0f4acad376",
+  "size": 209086
+ }
 }
