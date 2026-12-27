@@ -1,31 +1,35 @@
 {
  "file": "henday-racers-windows.zip",
- "build": "03af060",
- "protocol": 36,
- "size": 251086573,
- "sha256": "295cb3800c04f40dc444ba5b856d24339ddbc8ee6214a41e64779d9e94f5bc1d",
- "at": "068ab11fb34bfd9948b395f8b1d15a8a779bce5f",
- "uploaded": "2026-12-26T20:36:35Z",
+ "build": "f44bf25",
+ "protocol": 37,
+ "size": 312562552,
+ "sha256": "694f15fbc4e4a2c9b18ed0aec6e9cf28f096b9ac9daa9e482e9ac914b12154ba",
+ "at": "c6c58e9422be95e0313180ba19eaf3e98a29714a",
+ "uploaded": "2026-12-27T01:18:10Z",
  "pieces": [
   {
    "sha256": "e33a058d0d15a91603d20e2624d332cf5066a042dbbb6bc18a7462f0fc91892b",
    "size": 2386
   },
   {
-   "sha256": "1c5c0ac5a855c97161e5a8e5a274d91a7d9baf17270df860001b7bf745136b8f",
-   "size": 48817556
+   "sha256": "8e77bb1150eb014ea68de283ab332e3a44143dcf19113799611faa2c18e94e14",
+   "size": 53088047
   },
   {
    "sha256": "6d1fde40796ed7523be0db030caa71620c4e79fb46f4a200233a228b59688ec5",
    "size": 5941954
   },
   {
-   "sha256": "e4f9a8d5ee95f9b5c99e8781e0ffcbecf4a3061199d2990ec29fdf2a0a85b3fd",
-   "size": 22043382
+   "sha256": "9ab558eb8adcc24ece0c4abb280335601dc37b72e608768dd918a5f850ed0fb5",
+   "size": 22037783
   },
   {
-   "sha256": "20edc18c12459efd027c7acb504a5efcbe0f81ce96480aa965d24bb4772650d5",
-   "size": 19840902
+   "sha256": "ae2745c438af0087a589f9d67db70968246d2cf01e71f4ef2e6dadfeb10addaf",
+   "size": 22285322
+  },
+  {
+   "sha256": "a05596925a0f7effbe3b8aaeb7bf579f22865dea7765a0672bce5bc4f53f6e7d",
+   "size": 21275113
   },
   {
    "sha256": "8d56dd74c605058219c202b510a8366206468cefe77227063eb82b7598d45d71",
@@ -44,20 +48,28 @@
    "size": 3496108
   },
   {
+   "sha256": "49b29918f32612025e9b8dd3d756f7d00d6a9fb84d746e743367953bb666eb9a",
+   "size": 19064952
+  },
+  {
    "sha256": "b517d8facc4dedaad670c54aa37a39814837fdb4c48e84b249d7937396f99bed",
    "size": 1115190
   },
   {
-   "sha256": "184b37ec28bb9c5dee1c7de64e1daf0d077bb64dda2bbc020188fa308fa8c616",
-   "size": 32257337
+   "sha256": "13b884e73baa0e07f9e5121ec6d2873aa52c4ba45b6179da114638fbb0085bd4",
+   "size": 13689972
+  },
+  {
+   "sha256": "8094d7304a22d827ace24ec025dae1f88f60aae67ef7924d504801126f818693",
+   "size": 32253827
   },
   {
    "sha256": "e629e70328e694fc415cc1cc0ab4fb1e2017fa3098a5c176fcd4a428ca2a5575",
    "size": 283297
   },
   {
-   "sha256": "8f26c741e5d9baa3de267c9e0a8a4868f31c848d0a6f75b4ced7769ef861ac95",
-   "size": 3707184
+   "sha256": "03cff152de061b457958d128ef514c75d5dac475e4ebd482df61084f020ab97a",
+   "size": 3707212
   },
   {
    "sha256": "a0490c948c1e0c45d0f96a9793ad1d22257c2633055e4e58dd7df783f050bd6c",
@@ -72,8 +84,8 @@
    "size": 1723161
   },
   {
-   "sha256": "70d32e5d283960734e8fed5671f77d2ccd84fb3fc6b016fe8c764e0f4e364b21",
-   "size": 10730777
+   "sha256": "f84842ad234060da79f0dd79df234fde997affb43ab26609a5ea9ed240b0494f",
+   "size": 10792136
   },
   {
    "sha256": "57419bdd6227b637c3c9a213ff58a2c78d9b218251bc2377916d32208f4238d5",
@@ -84,24 +96,24 @@
    "size": 55301
   },
   {
-   "sha256": "d5954e383f6cb6c5ddc10b9f61c169d3b30f75a627456a7a9e55dab42c099a3e",
-   "size": 389107
+   "sha256": "109345bfe99170cd00e450f4787e202588b5940d5567f0fd44d3b402c57ab0e4",
+   "size": 434791
   },
   {
-   "sha256": "aed39e1a12d2e4970bd477e77522dc41fc9d1fc85cfb9ba48c9042a8787df1e6",
-   "size": 229854
+   "sha256": "a0a1ac3e3604074c620883f12b14110093b5c5b24e2595fb9bacabc96ebc8021",
+   "size": 856278
   },
   {
-   "sha256": "639f13870911b94aebf892626efc83ae2eaddaf13f81023bdedf20d63fb1898d",
-   "size": 113216
+   "sha256": "80afc7ded315f481ff90ab490d912911b2d50443d34e1f0ffa088af5b3c991ba",
+   "size": 114047
   },
   {
    "sha256": "e5b6d6a87e6ebe52da51db39d2ce1b8ade6b624627e6709bffe60d077e829bbe",
    "size": 896
   },
   {
-   "sha256": "7f4225c93c4678cb23daf858d209cf2ac1741ae45664adab8b6df3c14a2c6f87",
-   "size": 127021
+   "sha256": "8c50b3bcb13522b5afcc996e98ffa4114f56efd916703ff676469fb1a43e62ed",
+   "size": 132835
   }
  ]
 }
