@@ -1,11 +1,11 @@
 {
  "file": "henday-racers-windows.zip",
- "build": "3ba0154",
+ "build": "e7b6968",
  "protocol": 42,
- "size": 427071521,
- "sha256": "3e9a44a3e9ed9aafd02b746fce6c6653f788e9562724ddfb41df0aaf98b16192",
- "at": "aaa1f846311aad8b6a367c0e5f0b57bf83c3ccce",
- "uploaded": "2026-12-28T03:14:19Z",
+ "size": 427072103,
+ "sha256": "2f0f281054ba40b4e1789505a028d062be278f2e58e6168b84a19204bf283705",
+ "at": "7990d6e8b228a3a37cb777b8f130e78c54747771",
+ "uploaded": "2026-12-28T03:44:47Z",
  "pieces": [
   {
    "sha256": "a98a3a136cd424c054aab6343414bbb38f66c4bb6bf4845c95bed69b734663dd",
@@ -104,8 +104,8 @@
    "size": 2207095
   },
   {
-   "sha256": "d2d5b5a72e6b467aaf47cffc3a2613a60e94e96f0b5c8f4187cc55308542b57b",
-   "size": 12673167
+   "sha256": "959e8b157e8a76cafd26aebf1942e5f6c3c88333fcbedbc035b4b97856b739ea",
+   "size": 12673749
   },
   {
    "sha256": "57419bdd6227b637c3c9a213ff58a2c78d9b218251bc2377916d32208f4238d5",
@@ -132,13 +132,13 @@
    "size": 896
   },
   {
-   "sha256": "44ee0e2cb1cf507645b795362150199aa554231a5229101551d9f45f5ea772e3",
+   "sha256": "ea6e1a672a847979f0745b909d607ea8a846a32097f718f5c6609a5bae15e930",
    "size": 191092
   }
  ],
  "launcher": 1,
  "files": {
-  "sha256": "e2f3a63813267611c2f94456f3d6eadc5e55a3bbee6ee6ab2047946ff680adb0",
+  "sha256": "73b031a5eae5e4a4d22a426e2f1a6380faec4e81c4ff9d45b0e691ae5a0f6d35",
   "size": 283313
  }
 }
