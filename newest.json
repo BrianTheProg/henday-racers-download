@@ -1,11 +1,11 @@
 {
  "file": "henday-racers-windows.zip",
- "build": "acba9f1",
+ "build": "606316c",
  "protocol": 46,
- "size": 499763684,
- "sha256": "e5b6fbbef01bf0ee8237f50319af1b9ce1b64f942269f2f152a797d1f25a0e96",
- "at": "25abc9e07826a39408ef1855d95b51d09cc5b15e",
- "uploaded": "2026-12-29T17:45:19Z",
+ "size": 499893312,
+ "sha256": "66be5b9afa4e7d0ccc4c7eaf3b47ece63aa82ead6322ba39809c0750e8475435",
+ "at": "74300209ebeb23e27067c39309cf2690211688b6",
+ "uploaded": "2026-12-29T19:37:59Z",
  "pieces": [
   {
    "sha256": "44b61a096bc212fc9b2aba609f37618e569e84894d78fff4bc5e478a857bce4e",
@@ -84,8 +84,8 @@
    "size": 19335341
   },
   {
-   "sha256": "d8a323ec59da6bf00ffb5e2046bf6cd21275b9aa4ad26347c44f7d0f9d6d2015",
-   "size": 33742882
+   "sha256": "f2ec9190da5ae0d85fa5a5dc084f097e847de7f2f91a2e9a13ebf6268df90c08",
+   "size": 33743031
   },
   {
    "sha256": "e629e70328e694fc415cc1cc0ab4fb1e2017fa3098a5c176fcd4a428ca2a5575",
@@ -112,16 +112,16 @@
    "size": 2207095
   },
   {
-   "sha256": "b0e1d123103e3d4890b162db10439679eef5f5805b73ddaddf4ec72fdf25c310",
-   "size": 13495522
+   "sha256": "d5c5ccede77a487aa1270a04ef5d349729aa0ee52417686113686e4c771446ba",
+   "size": 13624221
   },
   {
    "sha256": "57419bdd6227b637c3c9a213ff58a2c78d9b218251bc2377916d32208f4238d5",
    "size": 59666810
   },
   {
-   "sha256": "411248363849501e7d689b8028b11008dce608a7b612ba39ed2c1f39f6f21529",
-   "size": 55976
+   "sha256": "8b380301dc5d47ca33a0c397bae0baf9324d91674d47b58a87df57bac23c5964",
+   "size": 56671
   },
   {
    "sha256": "0e292eca08dbeaa54f25eb0e9f7c13c17da9ebd3332cd929f874aeddb2bbca72",
@@ -140,13 +140,13 @@
    "size": 896
   },
   {
-   "sha256": "a513b7c29d22ef7eff06898d375482076850fd75753cb7b491292ea28bfed7ea",
-   "size": 299312
+   "sha256": "525bdf091fc3ab1cf179b2fcc4f02751db5d0c0adca519d0be6a2db302f04a10",
+   "size": 299397
   }
  ],
  "launcher": 1,
  "files": {
-  "sha256": "7bd36b206475e04ad287b503c799b931adb5908ed3f3326b2775f668da12cc4a",
-  "size": 441613
+  "sha256": "8d71fd5db7f42f0b125b5a2b66f8a9a8f3585f0c575a015cb567b0a68e2a4d69",
+  "size": 441734
  }
 }
