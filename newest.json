@@ -1,19 +1,19 @@
 {
  "file": "henday-racers-windows.zip",
- "build": "606316c",
- "protocol": 46,
- "size": 499893312,
- "sha256": "66be5b9afa4e7d0ccc4c7eaf3b47ece63aa82ead6322ba39809c0750e8475435",
- "at": "74300209ebeb23e27067c39309cf2690211688b6",
- "uploaded": "2026-12-29T19:37:59Z",
+ "build": "0d2d3aa",
+ "protocol": 47,
+ "size": 500288811,
+ "sha256": "9a429f4ac1049efb9d60c169acb9919e5d28ff228795e58077a0dd4d7e2c5b48",
+ "at": "1b08ad173dad578bc11b367eab76646d45672e83",
+ "uploaded": "2026-12-30T02:07:44Z",
  "pieces": [
   {
    "sha256": "44b61a096bc212fc9b2aba609f37618e569e84894d78fff4bc5e478a857bce4e",
    "size": 2520
   },
   {
-   "sha256": "93e146f91a27d02063b1daee3f4336fa996cdff608ce9dc6f0d9065ad299cea9",
-   "size": 59641485
+   "sha256": "3e73515e3611017b2d7973034c89a014295b04d2df8491d4949273cf68d64421",
+   "size": 59723373
   },
   {
    "sha256": "6d1fde40796ed7523be0db030caa71620c4e79fb46f4a200233a228b59688ec5",
@@ -84,8 +84,8 @@
    "size": 19335341
   },
   {
-   "sha256": "f2ec9190da5ae0d85fa5a5dc084f097e847de7f2f91a2e9a13ebf6268df90c08",
-   "size": 33743031
+   "sha256": "d3e497444a125393016996c181f8c42b1b9c649a614892eeef0a36d414d0db08",
+   "size": 33952608
   },
   {
    "sha256": "e629e70328e694fc415cc1cc0ab4fb1e2017fa3098a5c176fcd4a428ca2a5575",
@@ -112,8 +112,8 @@
    "size": 2207095
   },
   {
-   "sha256": "d5c5ccede77a487aa1270a04ef5d349729aa0ee52417686113686e4c771446ba",
-   "size": 13624221
+   "sha256": "2e69f1a7a5b64218828bda88dd5d8aa3d934fb55c28fc0b54936b9f03b0e66f2",
+   "size": 13677485
   },
   {
    "sha256": "57419bdd6227b637c3c9a213ff58a2c78d9b218251bc2377916d32208f4238d5",
@@ -124,8 +124,8 @@
    "size": 56671
   },
   {
-   "sha256": "0e292eca08dbeaa54f25eb0e9f7c13c17da9ebd3332cd929f874aeddb2bbca72",
-   "size": 715458
+   "sha256": "f31901b001fd6cfcb76ab773f5a41dfc00954d7413e86b4acd367c2b94ed2ed3",
+   "size": 764814
   },
   {
    "sha256": "9d4f1dacf8ad875d8f0390d48503b6d22b465327e961442f7c654f13c7fe772b",
@@ -140,13 +140,13 @@
    "size": 896
   },
   {
-   "sha256": "525bdf091fc3ab1cf179b2fcc4f02751db5d0c0adca519d0be6a2db302f04a10",
-   "size": 299397
+   "sha256": "8bbc43360fc3c814c1d0953ab4cceccf74e9daf879ee13cdb431fce5db11462c",
+   "size": 300811
   }
  ],
  "launcher": 1,
  "files": {
-  "sha256": "8d71fd5db7f42f0b125b5a2b66f8a9a8f3585f0c575a015cb567b0a68e2a4d69",
-  "size": 441734
+  "sha256": "c202ca9218d58fc48f1b7220e7fc18652e2381e77910658c2d32186091d6c6b6",
+  "size": 443800
  }
 }
